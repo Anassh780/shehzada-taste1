@@ -1,0 +1,15 @@
+id,name,price,stop,code,note,name_ur
+zinger-burger,Zinger Burger,300,burgers,FF-01,,زنگر برگر
+zinger-shawarma,Zinger Shawarma,300,burgers,FF-02,,زنگر شوارما
+chicken-egg-burger,Chicken Egg Burger,250,burgers,FF-03,,چکن ایگ برگر
+double-egg-burger,Double Egg Burger,200,burgers,FF-04,,ڈبل ایگ برگر
+chicken-burger,Chicken Burger,200,burgers,FF-05,,چکن برگر
+chicken-shawarma,Chicken Shawarma,150,burgers,FF-06,,چکن شوارما
+shami-burger,Shami Burger,150,burgers,FF-07,,شامی برگر
+chicken-sandwich,Chicken Sandwich,70,burgers,FF-08,,چکن سینڈوچ
+chicken-samosa,Chicken Samosa,50,burgers,FF-09,,چکن سموسہ
+samosa-plate,Samosa Plate,120,burgers,FF-10,,سموسہ پلیٹ
+biryani-full,Biryani Full,250,rice,RS-01,Full plate,بریانی فل
+biryani-half,Biryani Half,200,rice,RS-02,Half plate,بریانی ہاف
+dahi-bhallay,Dahi Bhallay,150,rice,RS-03,,دہی بھلے
+fruit-chaat,Fruit Chaat,200,rice,RS-04,,فروٹ چاٹ
